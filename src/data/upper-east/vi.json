@@ -1,0 +1,611 @@
+{
+  "title": "The Upper East Saigon",
+  "description": "The Upper East Saigon là cuộc đối thoại giữa phong thái thanh lịch của Manhattan và sắc ấm nhiệt đới Đông Dương. Sự giao thoa từ hai miền văn hóa được diễn giải tinh tế qua lăng kính Sài Gòn đương đại, kiến tạo nên một không gian sống mang đậm tính nguyên bản và giàu chiều sâu.",
+  "logo": "/images/footer-logo.webp",
+  "darkLogo": "/images/header-logo-dark.webp",
+  "menuClose": "Đóng menu",
+  "menuTitle": "Khám phá dự án",
+  "homeLabel": "Trang chủ",
+  "skip": "Bỏ qua nội dung",
+  "menuLabel": "Mở menu",
+  "hero": "/images/hero.webp",
+  "heroSizes": [
+    [
+      "/images/hero.webp",
+      "2186w"
+    ]
+  ],
+  "intro": {
+    "title": "A LIFE IN REFLECTION",
+    "paragraphs": [
+      "Theo thời gian, ngôi nhà dần mang đậm dấu ấn của gia chủ. Từ diện mạo tổng thể đến từng chi tiết bài trí đều khắc họa rõ nét gu thẩm mỹ và bản sắc cá nhân.",
+      "Yên vị bên dòng chảy êm đềm, The Upper East Saigon mở ra nhịp sống tĩnh tại và khoáng đạt. Nét kiến trúc thanh lịch đồng điệu cùng mặt nước, nhẹ nhàng phản chiếu những giá trị được vun đắp hôm nay để trao truyền cho thế hệ tiếp nối."
+    ],
+    "background": "/images/reflection.webp",
+    "sketch": "/images/reflection-sketch.webp"
+  },
+  "heritage": {
+    "title": "Cảm hứng di sản hòa cùng hơi thở bản địa",
+    "description": "The Upper East Saigon là cuộc đối thoại giữa phong thái thanh lịch của Manhattan và sắc ấm nhiệt đới Đông Dương. Sự giao thoa từ hai miền văn hóa được diễn giải tinh tế qua lăng kính Sài Gòn đương đại, kiến tạo nên một không gian sống mang đậm tính nguyên bản và giàu chiều sâu.",
+    "heading": [
+      "Cảm hứng di sản",
+      "hòa cùng hơi thở bản địa"
+    ],
+    "left": "/images/heritage-garden.webp",
+    "right": "/images/heritage-balcony.webp",
+    "leftLine": "/images/heritage-garden-line.webp",
+    "rightLine": "/images/heritage-balcony-line.webp"
+  },
+  "location": {
+    "title": "THEO DÒNG UỐN KHÚC, CHẠM NHỊP PHỐ THỊ",
+    "description": "Giao hòa cùng cảnh quan sông nước, The Upper East Saigon thu trọn mọi trải nghiệm trong bán kính hoàn mỹ. Đủ gần để bắt nhịp đô thị, nhưng đủ tĩnh lặng để giữ trọn khoảng riêng.",
+    "map": "/images/location-map.webp",
+    "mapLogo": "/images/location-logo.webp",
+    "mapLines": "/images/location-lines.webp",
+    "sidebar": "/images/location-sidebar.webp",
+    "groups": [
+      {
+        "title": "GIÁO DỤC",
+        "items": [
+          {
+            "id": "01",
+            "label": "Trường Mầm non Sakura Montessori",
+            "x": 62.0,
+            "y": 75.0
+          },
+          {
+            "id": "02",
+            "label": "Trường Mầm non Hoa Sen",
+            "x": 65.7,
+            "y": 85.0
+          },
+          {
+            "id": "03",
+            "label": "Mầm non Quốc tế Kinderland",
+            "x": 61.34,
+            "y": 70.79
+          },
+          {
+            "id": "04",
+            "label": "Mầm non Quốc tế Busy Bees",
+            "x": 60.42,
+            "y": 73.28
+          },
+          {
+            "id": "05",
+            "label": "Mầm non Quốc tế Wisdomland",
+            "x": 49.86,
+            "y": 68.92
+          },
+          {
+            "id": "06",
+            "label": "Mầm non Quốc tế Song ngữ Victoria",
+            "x": 68.22,
+            "y": 92.96
+          },
+          {
+            "id": "07",
+            "label": "Trường Tiểu học Lương Thế Vinh 1",
+            "x": 58.66,
+            "y": 68.19
+          },
+          {
+            "id": "08",
+            "label": "Trường THCS Lương Định Của",
+            "x": 55.64,
+            "y": 74.77
+          },
+          {
+            "id": "09",
+            "label": "Hội đồng Anh",
+            "x": 62.9,
+            "y": 72.37
+          },
+          {
+            "id": "10",
+            "label": "Trung tâm Anh ngữ ILA",
+            "x": 33.35,
+            "y": 52.86
+          },
+          {
+            "id": "11",
+            "label": "Trường Tiểu học và THCS eSchool.",
+            "x": 64.09,
+            "y": 74.33
+          },
+          {
+            "id": "12",
+            "label": "Trường Tiểu học, THCS và THPT Tuệ Đức",
+            "x": 68.22,
+            "y": 69.36
+          },
+          {
+            "id": "13",
+            "label": "Trường Quốc tế Úc",
+            "x": 53.09,
+            "y": 50.95
+          },
+          {
+            "id": "14",
+            "label": "Trường Liên cấp Song ngữ ICS",
+            "x": 81.66,
+            "y": 50.5
+          },
+          {
+            "id": "15",
+            "label": "Trường Quốc tế Mỹ TAS",
+            "x": 67.53,
+            "y": 46.46
+          },
+          {
+            "id": "16",
+            "label": "Trường THCS và THPT Trần Đại Nghĩa",
+            "x": 2.0,
+            "y": 68.87
+          },
+          {
+            "id": "17",
+            "label": "Trường Quốc tế Việt Úc",
+            "x": 32.65,
+            "y": 75.04
+          }
+        ]
+      },
+      {
+        "title": "MUA SẮM",
+        "items": [
+          {
+            "id": "18",
+            "label": "Siêu thị Co.op",
+            "x": 71.52,
+            "y": 76.13
+          },
+          {
+            "id": "19",
+            "label": "Siêu thị Genshai Vista Verde",
+            "x": 59.52,
+            "y": 70.74
+          },
+          {
+            "id": "20",
+            "label": "Cửa hàng Annam Gourmet Feliz en Vista",
+            "x": 56.96,
+            "y": 67.1
+          },
+          {
+            "id": "21",
+            "label": "Siêu thị Kingfoodmart",
+            "x": 54.48,
+            "y": 78.97
+          },
+          {
+            "id": "22",
+            "label": "TTTM Thiso Mall Sala",
+            "x": 22.78,
+            "y": 83.35
+          },
+          {
+            "id": "23",
+            "label": "MM Mega Market An Phú",
+            "x": 47.35,
+            "y": 26.9
+          },
+          {
+            "id": "24",
+            "label": "TTTM Estella Place",
+            "x": 51.51,
+            "y": 24.99
+          },
+          {
+            "id": "25",
+            "label": "TTTM Vincom Mega Mall Thảo Điền",
+            "x": 40.15,
+            "y": 19.74
+          }
+        ]
+      },
+      {
+        "title": "THỂ THAO",
+        "items": [
+          {
+            "id": "26",
+            "label": "KLHTT Rạch Chiếc (dự kiến 2031)",
+            "x": 59.9,
+            "y": 16.57
+          },
+          {
+            "id": "27",
+            "label": "KLHTT Pickleball & Bóng đá MSC",
+            "x": 51.25,
+            "y": 72.2
+          },
+          {
+            "id": "28",
+            "label": "The Court Pickleball",
+            "x": 58.58,
+            "y": 84.33
+          },
+          {
+            "id": "29",
+            "label": "Sân Pickleball Kitchen Zone",
+            "x": 59.38,
+            "y": 65.52
+          },
+          {
+            "id": "30",
+            "label": "Sân Pickleball Saigon",
+            "x": 52.83,
+            "y": 67.29
+          },
+          {
+            "id": "31",
+            "label": "Sân bóng rổ Basketball Lab",
+            "x": 67.16,
+            "y": 87.28
+          }
+        ]
+      },
+      {
+        "title": "CÔNG VIÊN & VĂN HÓA",
+        "items": [
+          {
+            "id": "32",
+            "label": "Công viên ven sông",
+            "x": 56.66,
+            "y": 82.25
+          },
+          {
+            "id": "33",
+            "label": "Công viên Thạnh Mỹ Lợi",
+            "x": 62.41,
+            "y": 85.97
+          },
+          {
+            "id": "34",
+            "label": "Cung Thiếu nhi TP.HCM – Thủ Thiêm",
+            "x": 19.74,
+            "y": 77.33
+          },
+          {
+            "id": "35",
+            "label": "Quảng trường Thủ Thiêm",
+            "x": 11.62,
+            "y": 67.94
+          },
+          {
+            "id": "36",
+            "label": "Nhà hát Giao hưởng, Nhạc và Vũ kịch",
+            "x": 9.83,
+            "y": 73.08
+          }
+        ]
+      },
+      {
+        "title": "SỨC KHỎE",
+        "items": [
+          {
+            "id": "37",
+            "label": "Bệnh viện Lê Văn Thịnh",
+            "x": 76.74,
+            "y": 61.82
+          },
+          {
+            "id": "38",
+            "label": "Bệnh viện Quốc tế Mỹ (AIH)",
+            "x": 48.87,
+            "y": 41.16
+          },
+          {
+            "id": "39",
+            "label": "Phòng khám Quốc tế Victoria Healthcare",
+            "x": 35.72,
+            "y": 49.58
+          },
+          {
+            "id": "40",
+            "label": "Bệnh viện Đa khoa Quốc tế Vinmec Central Park",
+            "x": 20.33,
+            "y": 37.44
+          }
+        ]
+      },
+      {
+        "title": "HÀNH CHÍNH – KINH TẾ",
+        "items": [
+          {
+            "id": "41",
+            "label": "Phòng Giao dịch số 1 – Kho bạc Nhà nước Khu vực II",
+            "x": 60.65,
+            "y": 68.09
+          },
+          {
+            "id": "42",
+            "label": "Trung tâm Hành chính TP.HCM Khu vực II",
+            "x": 57.58,
+            "y": 77.44
+          },
+          {
+            "id": "43",
+            "label": "Trung tâm Tài chính Quốc tế Việt Nam",
+            "x": 10.03,
+            "y": 76.46
+          }
+        ]
+      }
+    ]
+  },
+  "stats": {
+    "title": "Không gian sống tĩnh tại",
+    "description": "The Upper East Saigon mang nhịp sống cân bằng giữa những chuyển động của thành phố. Những khoảng thoáng đãng và tầm nhìn rộng tạo nên cảm giác nhẹ nhõm, riêng tư mỗi khi trở về.",
+    "rows": [
+      [
+        {
+          "label": "Quy mô dự án",
+          "value": "9.513",
+          "unit": "m²"
+        },
+        {
+          "label": "Diện tích cây xanh",
+          "value": "1.903",
+          "unit": "m²"
+        }
+      ],
+      [
+        {
+          "label": "Số tầng",
+          "value": "22",
+          "unit": ""
+        },
+        {
+          "label": "Số căn hộ",
+          "value": "336",
+          "unit": ""
+        },
+        {
+          "label": "Căn hộ",
+          "value": "3-4",
+          "unit": "/ sàn"
+        }
+      ],
+      [
+        {
+          "label": "Số tòa",
+          "value": "5",
+          "unit": "TÒA"
+        },
+        {
+          "label": "Thang máy",
+          "value": "3",
+          "unit": "THANG /tòa"
+        }
+      ],
+      [
+        {
+          "label": "Căn hộ 2 ban công",
+          "value": "65,5%",
+          "unit": ""
+        },
+        {
+          "label": "Căn hộ view sông",
+          "value": "55%",
+          "unit": ""
+        }
+      ]
+    ],
+    "background": "/images/overview-background.webp",
+    "building": "/images/overview-building.webp",
+    "line": "/images/overview-line.webp"
+  },
+  "amenities": {
+    "title": "CHIỀU LÒNG MỌI THẾ HỆ",
+    "eyebrow": "tiện ích",
+    "slides": [
+      {
+        "title": "KHÔNG GIAN LÀM VIỆC & GẶP GỠ",
+        "description": "Cách bố trí hợp lý đáp ứng nhu cầu tập trung làm việc hay gặp gỡ đối tác, đồng thời giữ công việc tách biệt với sinh hoạt thường ngày của gia đình.",
+        "small": "/images/amenities-1-detail.webp",
+        "large": "/images/amenities-1-wide.webp"
+      },
+      {
+        "title": "RẠP CHIẾU PHIM & PHÒNG ÂM NHẠC",
+        "description": "Thế giới nghệ thuật tại gia, nơi mỗi sở thích có thể được tận hưởng theo cách riêng hoặc rộng mở để sẻ chia cùng những người thân yêu.",
+        "small": "/images/amenities-2-detail.webp",
+        "large": "/images/amenities-2-wide.webp"
+      },
+      {
+        "title": "phòng tập phục hồi & Giãn cơ",
+        "description": "Không gian dành cho rèn luyện thể lực, tăng cường sức bền và phục hồi sau vận động, để việc chăm sóc cơ thể trở thành một phần tự nhiên của đời sống mỗi ngày.",
+        "small": "/images/phong-tap-phuc-hoi-gian-co-02-96fa454.webp",
+        "large": "/images/phong-tap-phuc-hoi-gian-co-01-8aa4bf8.webp"
+      },
+      {
+        "title": "GOLF 3D & PHÒNG XÔNG HƠI",
+        "description": "Giao điểm của những nhu cầu tận hưởng khác biệt. Hai trải nghiệm chuyên biệt song hành, đáp ứng trọn vẹn từ đam mê thể thao đến liệu pháp thanh lọc cơ thể cho cả gia đình.",
+        "small": "/images/amenities-4-detail.webp",
+        "large": "/images/amenities-4-wide.webp"
+      }
+    ]
+  },
+  "design": {
+    "title": "SỰ HÒA HỢP TINH TẾ",
+    "eyebrow": "ngôn ngữ thiết kế",
+    "slides": [
+      {
+        "title": "tỷ lệ & nhịp điệu",
+        "description": "Âm hưởng Manhattan hiện diện qua tỷ lệ cân xứng và những đường nét thẳng đứng dứt khoát, tạo nên nhịp điệu cân bằng cho tổng thể. Ngôn ngữ kiến trúc được tinh giản, giữ lại vẻ thanh lịch và đương đại.",
+        "small": "/images/design-1-detail.webp",
+        "large": "/images/design-1-wide.webp"
+      },
+      {
+        "title": "CHIỀU SÂU CỦA VẬT LIỆU",
+        "description": "Sự đan xen giữa gỗ, đá tự nhiên, kim loại và kính gân tạo nên những lớp lang ấm áp cho tổ ấm. Nét tương phản giữa cứng và mềm, sáng và trầm mang lại một tổng thể hài hòa và tinh tế.",
+        "small": "/images/design-2-detail.webp",
+        "large": "/images/design-2-wide.webp"
+      },
+      {
+        "title": "ÁNH SÁNG & KHÔNG GIAN",
+        "description": "Hệ kính cao sát trần đưa ánh sáng tự nhiên tràn ngập từng góc nhỏ. Kiến trúc nhường chỗ cho cảnh quan, để dòng sông, đô thị và nắng trời hòa làm một trong trải nghiệm sống thường nhật.",
+        "small": "/images/design-3-detail.webp",
+        "large": "/images/design-3-wide.webp"
+      }
+    ]
+  },
+  "partners": {
+    "title": "CHUYÊN GIA ĐỒNG KIẾN TẠO",
+    "description": "Mỗi dự án đều xoay quanh một câu hỏi duy nhất: \"Đây có phải là nơi mình muốn sống?\" Đó là cách Bách Lộc định nghĩa sự thịnh vượng, không chỉ qua những thước đo vật chất, mà còn là chiều sâu cảm xúc trong từng khoảnh khắc an cư.",
+    "background": "/images/partners-background.webp",
+    "leadLogo": "/images/partner-bach-loc.webp",
+    "items": [
+      {
+        "label": "Tư vấn quản lý dự án",
+        "logo": "/images/partner-1.webp"
+      },
+      {
+        "label": "Thiết kế kiến trúc",
+        "logo": "/images/partner-2.webp"
+      },
+      {
+        "label": "Tổng thầu xây dựng",
+        "logo": "/images/partner-3.webp"
+      },
+      {
+        "label": "Thiết kế cảnh quan",
+        "logo": "/images/partner-4.webp"
+      },
+      {
+        "label": "Tư vấn giám sát",
+        "logo": "/images/partner-5.webp"
+      },
+      {
+        "label": "Thiết kế chiếu sáng mặt dựng",
+        "logo": "/images/partner-6.webp"
+      },
+      {
+        "label": "Tư vấn quản lý khối lượng",
+        "logo": "/images/partner-7.webp"
+      },
+      {
+        "label": "Tư vấn thương hiệu",
+        "logo": "/images/partner-8.webp"
+      },
+      {
+        "label": "Tư vấn mặt dựng",
+        "logo": "/images/partner-9.webp"
+      },
+      {
+        "label": "Thiết kế nội thất",
+        "logo": "/images/partner-10.webp"
+      }
+    ]
+  },
+  "form": {
+    "title": "KHI BẢN SẮC LÀ NẾP SỐNG",
+    "description": "Chia sẻ thông tin để đội ngũ của chúng tôi tiếp tục đồng hành cùng bạn.",
+    "prompt": "Bạn muốn nơi ở phù hợp với phong cách sống của mình như thế nào?",
+    "name": "Họ và tên*",
+    "phone": "Số điện thoại*",
+    "email": "Email",
+    "rooms": "Số phòng ngủ",
+    "floors": "Tầng",
+    "roomOptions": [
+      "3 phòng ngủ",
+      "Hơn 3 phòng ngủ"
+    ],
+    "floorOptions": [
+      "Tầng 3-10",
+      "Tầng 11-15",
+      "Trên tầng 15"
+    ],
+    "submit": "Gửi ngay",
+    "background": "/images/contact-background.webp"
+  },
+  "footer": {
+    "background": "/images/footer-background.webp",
+    "logo": "/images/footer-logo.webp",
+    "partnerLogo": "/images/footer-partner.webp",
+    "location": "Vị trí NAD",
+    "email": "Email",
+    "phone": "Hotline",
+    "connect": "Kết nối",
+    "copyright": "© 2026 NAD. All rights reserved.",
+    "legal": [
+      {
+        "title": "Miễn trừ trách nhiệm",
+        "paragraphs": [
+          "Thông tin trên website The Upper East Saigon được biên soạn và cập nhật cẩn trọng nhằm cung cấp thông tin tham khảo chung về dự án theo từng thời điểm.",
+          "Hình ảnh phối cảnh, bản vẽ, sơ đồ, mặt bằng tầng, bố trí nội thất, cảnh quan, vật liệu, trang thiết bị, tầm nhìn và các hình minh họa khác trên website chỉ nhằm mục đích giúp người xem hình dung về ý tưởng thiết kế và không gian định hướng của dự án. Các chi tiết này có thể được điều chỉnh trong quá trình phát triển, thiết kế và thi công để phù hợp với điều kiện thực tế tại công trường, yêu cầu kỹ thuật, phê duyệt của cơ quan nhà nước có thẩm quyền và các quy định pháp luật hiện hành.",
+          "Thông tin về khoảng cách, thời gian di chuyển, kết nối giao thông, tiện ích xung quanh và các địa điểm lân cận mang tính chất tham khảo dựa trên dữ liệu tại thời điểm công bố. Thời gian di chuyển thực tế có thể thay đổi tùy thuộc vào lộ trình lựa chọn, tình trạng giao thông và các yếu tố ngoại cảnh khác.",
+          "Tên thương hiệu, sản phẩm, vật liệu, phụ kiện, trang thiết bị hoặc các đối tác được giới thiệu trên website có thể được thay thế bằng các sản phẩm, vật liệu hoặc đối tác có tiêu chuẩn và chất lượng tương đương khi cần thiết, phù hợp với hồ sơ dự án đã được phê duyệt, thỏa thuận với khách hàng và quy định của pháp luật.",
+          "Chủ đầu tư bảo lưu quyền cập nhật hoặc điều chỉnh nội dung website để phản ánh tiến độ dự án hoặc các thay đổi được cơ quan có thẩm quyền chấp thuận. Việc cập nhật này không làm thay đổi các quyền và nghĩa vụ đã được xác lập theo các hợp đồng hoặc văn bản thỏa thuận có giá trị pháp lý ràng buộc giữa các bên.",
+          "Nội dung trên website này không cấu thành một lời đề nghị giao kết hợp đồng, cam kết bán hàng hay bảo đảm độc lập, trừ khi được xác nhận cụ thể bằng văn bản có giá trị pháp lý ràng buộc.",
+          "Trong trường hợp có bất kỳ sự khác biệt nào giữa thông tin trên website và hồ sơ pháp lý chính thức, văn bản được cơ quan có thẩm quyền phê duyệt hoặc hợp đồng đã ký kết giữa các bên, thì các văn bản có giá trị pháp lý ràng buộc sẽ được ưu tiên áp dụng."
+        ]
+      },
+      {
+        "title": "Chính sách bảo mật",
+        "paragraphs": [
+          "Cập nhật lần cuối: Ngày 29 tháng 09 năm 2026",
+          "Chính sách bảo mật này mô tả cách thức chúng tôi thu thập, sử dụng, lưu trữ, chia sẻ và bảo vệ dữ liệu cá nhân khi bạn truy cập theuppereastsaigon.com, đăng ký nhận thông tin về The Upper East Saigon, hoặc tương tác với chúng tôi qua các kênh liên quan.",
+          "Chúng tôi tôn trọng quyền riêng tư của bạn và cam kết xử lý dữ liệu cá nhân một cách minh bạch, đúng mục đích và tuân thủ các quy định pháp luật hiện hành về bảo vệ dữ liệu cá nhân.",
+          "1. Phạm vi áp dụng\nChính sách này áp dụng đối với dữ liệu cá nhân được thu thập thông qua website The Upper East Saigon và các kênh liên lạc liên quan, bao gồm biểu mẫu đăng ký, email, điện thoại và các phương thức liên hệ do chúng tôi cung cấp. Theo Chính sách này, “dữ liệu cá nhân” là thông tin dưới dạng ký hiệu, chữ viết, chữ số, hình ảnh, âm thanh hoặc dạng tương tự gắn liền với một con người cụ thể hoặc giúp xác định một con người cụ thể theo quy định của pháp luật.",
+          "2. Dữ liệu cá nhân được thu thập\nTùy thuộc vào cách bạn sử dụng website hoặc tương tác với chúng tôi, dữ liệu cá nhân thu thập có thể bao gồm:",
+          "• Họ và tên;\n• Số điện thoại;\n• Địa chỉ email;\n• Thông tin đăng ký, yêu cầu tư vấn hoặc thông tin bạn tự nguyện cung cấp;\n• Sở thích/nhu cầu tìm hiểu về dự án hoặc phương thức liên hệ ưu tiên;\n• Dữ liệu kỹ thuật phát sinh trong quá trình truy cập website như địa chỉ IP, loại thiết bị, loại trình duyệt, thời gian truy cập, các trang đã xem, cookies và các dữ liệu chẩn đoán tương tự.",
+          "Chúng tôi không chủ định thu thập dữ liệu cá nhân nhạy cảm thông qua các biểu mẫu tiêu chuẩn trên website, trừ khi thực sự cần thiết cho mục đích cụ thể và được thực hiện đúng quy định pháp luật.",
+          "3. Mục đích xử lý dữ liệu cá nhân\nDữ liệu cá nhân có thể được xử lý cho một hoặc nhiều mục đích sau:",
+          "• Tiếp nhận và phản hồi các thông tin đăng ký, câu hỏi hoặc yêu cầu tư vấn;\n• Cung cấp thông tin cập nhật về The Upper East Saigon, sản phẩm, sự kiện, chương trình bán hàng hoặc nội dung mà bạn quan tâm;\n• Liên hệ và hỗ trợ khách hàng tiềm năng trong quá trình tìm hiểu dự án;\n• Quản lý và nâng cao chất lượng dịch vụ khách hàng;\n• Phân tích hiệu quả website nhằm tối ưu hóa nội dung, tính năng và trải nghiệm người dùng;\n• Duy trì vận hành, tính toàn vẹn và an ninh bảo mật của website;\n• Ngăn chặn, phát hiện và giảm thiểu các hành vi gian lận, lạm dụng hoặc truy cập trái phép;\n• Thực hiện nghĩa vụ theo yêu cầu của cơ quan nhà nước có thẩm quyền hoặc quy định của pháp luật;\n• Các mục đích khác được thông báo tại thời điểm thu thập và dựa trên cơ sở pháp lý hợp pháp.",
+          "Trường hợp dữ liệu cá nhân được sử dụng cho mục đích quảng bá, tiếp thị hoặc thông tin thương mại, hoạt động xử lý sẽ chỉ được thực hiện trong phạm vi sự đồng ý của bạn hoặc theo quy định pháp luật.",
+          "4. Sự đồng ý của người dùng\nKhi pháp luật yêu cầu phải có sự đồng ý, chúng tôi chỉ xử lý dữ liệu cá nhân sau khi bạn đã được thông báo đầy đủ về loại dữ liệu thu thập, mục đích và phạm vi xử lý. Sự đồng ý phải được thể hiện rõ ràng, có thể kiểm chứng được, chẳng hạn như tích chọn vào ô xác nhận, gửi biểu mẫu trực tuyến hoặc các hành động cụ thể khác.\nBạn có quyền rút lại sự đồng ý theo quy định pháp luật. Việc rút lại sự đồng ý không ảnh hưởng đến tính hợp pháp của việc xử lý dữ liệu đã thực hiện trước đó. Pháp luật cũng quy định một số trường hợp dữ liệu cá nhân có thể được xử lý mà không cần sự đồng ý, ví dụ trong các tình huống khẩn cấp để bảo vệ quyền và lợi ích hợp pháp hoặc theo yêu cầu chính thức từ cơ quan nhà nước có thẩm quyền.",
+          "5. Phương thức xử lý dữ liệu\nDữ liệu cá nhân có thể được xử lý bằng phương thức điện tử, tự động, thủ công hoặc kết hợp các phương thức tùy theo hệ thống vận hành và mục đích xử lý. Hoạt động xử lý có thể bao gồm thu thập, ghi chép, lưu trữ, truy cập, sắp xếp, phân tích, sử dụng, tiết lộ, cập nhật, chỉnh sửa, hạn chế xử lý, xóa dữ liệu hoặc các hành động liên quan khác theo quy định.",
+          "6. Chia sẻ dữ liệu cá nhân\nChúng tôi không bán dữ liệu cá nhân. Trong phạm vi cần thiết để thực hiện các mục đích nêu tại Chính sách này, dữ liệu cá nhân có thể được chia sẻ với:",
+          "• Các đơn vị liên kết tham gia phát triển, bán hàng, quản lý hoặc vận hành The Upper East Saigon;\n• Các đơn vị phân phối, đại lý hoặc đội ngũ tư vấn bán hàng được chỉ định;\n• Các nhà cung cấp dịch vụ bên thứ ba về công nghệ thông tin, lưu trữ web, lưu trữ dữ liệu, CRM, giải pháp email, chăm sóc khách hàng và các hệ thống hỗ trợ vận hành;\n• Các đơn vị tư vấn chuyên nghiệp, kiểm toán và tư vấn pháp lý;\n• Cơ quan nhà nước có thẩm quyền khi có yêu cầu chính thức theo quy định;\n• Các bên khác khi có sự đồng ý của bạn hoặc pháp luật cho phép.",
+          "Việc chia sẻ dữ liệu được giới hạn nghiêm ngặt ở mức cần thiết và các bên tiếp nhận phải cam kết thực hiện các biện pháp bảo mật dữ liệu phù hợp theo quy định pháp luật.",
+          "7. Chuyển dữ liệu ra nước ngoài\nTrong một số trường hợp, nền tảng công nghệ, hệ thống lưu trữ đám mây hoặc nhà cung cấp dịch vụ được chúng tôi sử dụng có thể đặt hạ tầng hoặc máy chủ ngoài lãnh thổ Việt Nam. Khi có sự chuyển giao dữ liệu cá nhân ra nước ngoài, hoạt động chuyển giao và xử lý sau đó sẽ được thực hiện tuân thủ nghiêm ngặt các quy định của pháp luật về bảo vệ dữ liệu cá nhân.",
+          "8. Thời gian lưu trữ dữ liệu\nDữ liệu cá nhân được lưu trữ trong khoảng thời gian cần thiết để hoàn thành các mục đích đã thông báo, trong thời gian sự đồng ý của bạn còn hiệu lực, hoặc theo yêu cầu thực hiện nghĩa vụ pháp lý. Khi mục đích xử lý đã hoàn thành và không còn cơ sở pháp lý để tiếp tục lưu trữ, dữ liệu cá nhân sẽ được xóa, tiêu hủy hoặc ẩn danh một cách an toàn theo đúng quy định.",
+          "9. Bảo mật dữ liệu\nChúng tôi áp dụng các biện pháp kỹ thuật, tổ chức và quản trị phù hợp để bảo vệ dữ liệu cá nhân khỏi sự truy cập, sử dụng, chỉnh sửa, tiết lộ, mất mát hoặc tiêu hủy trái phép. Các biện pháp này bao gồm kiểm soát quyền truy cập, xác thực hệ thống, bảo mật hạ tầng công nghệ, sao lưu định kỳ và quản lý nhà cung cấp. Mặc dù luôn nỗ lực duy trì các biện pháp bảo mật nghiêm ngặt, không có phương thức truyền tải qua internet hay lưu trữ điện tử nào có thể đảm bảo an toàn tuyệt đối 100%.",
+          "10. Quyền của bạn đối với dữ liệu cá nhân\nTrong phạm vi và điều kiện luật định, bạn có các quyền:",
+          "• Được biết về hoạt động xử lý dữ liệu cá nhân của mình;\n• Đồng ý hoặc không đồng ý cho phép xử lý dữ liệu;\n• Rút lại sự đồng ý;\n• Truy cập, xem hoặc yêu cầu chỉnh sửa dữ liệu cá nhân;\n• Yêu cầu cung cấp dữ liệu cá nhân;\n• Yêu cầu xóa dữ liệu cá nhân;\n• Yêu cầu hạn chế xử lý dữ liệu;\n• Phản đối xử lý dữ liệu theo luật định;\n• Khiếu nại, tố cáo, khởi kiện hoặc thực hiện các quyền khác theo quy định của pháp luật.",
+          "Các quyền này chịu sự ràng buộc bởi các điều kiện, giới hạn và ngoại lệ theo pháp luật tại từng thời điểm. Nhằm bảo vệ an toàn cho dữ liệu cá nhân của bạn, chúng tôi có thể yêu cầu xác minh danh tính trước khi xử lý yêu cầu.",
+          "11. Cookies và công nghệ theo dõi\nWebsite có thể sử dụng cookie, pixel, thẻ đo lường và các công nghệ tương tự nhằm duy trì vận hành ổn định, ghi nhớ tùy chọn người dùng, phân tích lưu lượng và đánh giá hiệu quả truyền thông:",
+          "• Cookie thiết yếu: Cần thiết cho các chức năng cơ bản và tính ổn định của website;\n• Cookie phân tích: Giúp chúng tôi hiểu rõ hơn cách người dùng tương tác để cải thiện trải nghiệm;\n• Cookie và công nghệ quảng cáo: Dùng để đo lường hiệu quả truyền thông hoặc hiển thị nội dung phù hợp.",
+          "Một số công nghệ có thể do bên thứ ba cung cấp (như Google, Meta…), khi đó dữ liệu phát sinh có thể được xử lý theo chính sách quyền riêng tư của họ. Bạn có thể chấp nhận, từ chối hoặc tùy chỉnh cookie không thiết yếu qua cài đặt trên website/trình duyệt. Việc tắt cookie có thể ảnh hưởng đến trải nghiệm hoặc tính năng của trang.",
+          "12. Liên kết của bên thứ ba\nWebsite có thể chứa liên kết dẫn đến các trang web hoặc dịch vụ bên ngoài do bên thứ ba quản trị. Chính sách bảo mật này chỉ áp dụng cho dữ liệu thu thập qua website The Upper East Saigon. Khi chuyển hướng sang website bên thứ ba, bạn vui lòng tham khảo chính sách quyền riêng tư và điều khoản sử dụng riêng của các trang đó.",
+          "13. Thay đổi Chính sách bảo mật\nChúng tôi có thể sửa đổi hoặc cập nhật Chính sách bảo mật này theo từng thời điểm để phù hợp với hoạt động thực tế hoặc yêu cầu pháp luật. Phiên bản mới nhất sẽ được đăng tải trên website kèm theo ngày hiệu lực cập nhật. Trường hợp các sửa đổi có ảnh hưởng lớn đến quyền lợi của bạn, chúng tôi sẽ thực hiện thông báo hoặc thu thập lại sự đồng ý theo đúng luật định."
+        ]
+      }
+    ]
+  },
+  "menu": [
+    {
+      "id": "reflection",
+      "label": "A LIFE IN REFLECTION"
+    },
+    {
+      "id": "heritage",
+      "label": "Cảm hứng di sản hòa cùng hơi thở bản địa"
+    },
+    {
+      "id": "location",
+      "label": "THEO DÒNG UỐN KHÚC, CHẠM NHỊP PHỐ THỊ"
+    },
+    {
+      "id": "overview",
+      "label": "Không gian sống tĩnh tại"
+    },
+    {
+      "id": "amenities",
+      "label": "CHIỀU LÒNG MỌI THẾ HỆ"
+    },
+    {
+      "id": "design",
+      "label": "SỰ HÒA HỢP TINH TẾ"
+    },
+    {
+      "id": "partners",
+      "label": "CHUYÊN GIA ĐỒNG KIẾN TẠO"
+    },
+    {
+      "id": "contact",
+      "label": "KHI BẢN SẮC LÀ NẾP SỐNG"
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+.upper-contact,
+.upper-footer {
+  position: relative;
+  isolation: isolate;
+  font-family: var(--upper-body, Arial, sans-serif);
+}
+
+.upper-contact-backdrop {
+  z-index: -1;
+  object-fit: cover;
+}
+
+.upper-contact {
+  display: grid;
+  place-items: center;
+  min-height: 49.48vw;
+  padding: 14px 15px;
+  background-color: #f5e8d4;
+  color: #441a18;
+}
+
+.upper-contact-card {
+  width: min(100%, 620px);
+  padding: 27px 17px 38px;
+  background: #f5e8d4;
+}
+
+.upper-contact .upper-contact-card h2 {
+  margin: 0;
+  font-family: var(--upper-heading, Georgia, serif);
+  font-size: 24.5px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: pre-line;
+}
+
+.upper-contact-description {
+  margin: 10px 10px 17px;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.upper-contact-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 11px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.upper-contact-fields :is(input, select) {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid #35282433;
+  border-radius: 20px;
+  background: transparent;
+  color: #2d1917;
+  font: inherit;
+}
+
+.upper-contact-fields input::placeholder {
+  color: #2d191799;
+}
+
+.upper-contact-fields :is(input, select):focus-visible,
+.upper-contact-submit:focus-visible {
+  outline: 2px solid #441a18;
+  outline-offset: 2px;
+}
+
+.upper-contact-prompt {
+  margin: 4px 0 0;
+}
+
+.upper-contact-select {
+  position: relative;
+  display: block;
+}
+
+.upper-contact-select::after {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-30%);
+  border: 6px solid transparent;
+  border-top-color: #352824;
+  border-bottom: 0;
+  content: "";
+  pointer-events: none;
+}
+
+.upper-contact-fields select {
+  appearance: none;
+  min-height: 41px;
+  padding-right: 38px;
+  border-radius: 60px;
+  cursor: pointer;
+}
+
+.upper-contact-submit {
+  justify-self: center;
+  min-width: 156px;
+  min-height: 36px;
+  margin-top: 13px;
+  padding-inline: 18px;
+  border-radius: 60px;
+  background: #352824;
+  color: #f5e8d4;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: background-color 180ms;
+}
+
+.upper-contact-submit:hover {
+  background-color: #6e4032;
+}
+
+.upper-contact-feedback {
+  margin: 0;
+  font-size: 13px;
+}
+
+.upper-contact-feedback a {
+  text-decoration: underline;
+}
+
+.upper-footer {
+  padding: 46px 15px 18px;
+  background: #441a18;
+  color: #f5e8d4;
+}
+
+.upper-footer-inner {
+  display: grid;
+  max-width: 1800px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.upper-footer-logo {
+  width: 177px;
+  height: auto;
+  margin: 0 auto 34px;
+  object-fit: contain;
+}
+
+.upper-footer-info {
+  min-width: 0;
+  font-size: 15.5px;
+  line-height: 1.5;
+}
+
+.upper-footer-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: #f5e8d4bf;
+}
+
+.upper-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  margin-top: 7px;
+}
+
+.upper-footer a:hover,
+.upper-footer button:hover {
+  color: #ffefd8;
+}
+
+.upper-footer-item a:hover,
+.upper-footer-credit a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.upper-footer-social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  color: #f5e8d4;
+}
+
+.upper-footer-social a {
+  display: grid;
+  min-width: 40px;
+  min-height: 42px;
+  place-items: center;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.upper-footer-social span {
+  font-size: 25px;
+  font-weight: 900;
+}
+
+.upper-footer-social svg {
+  width: 24px;
+  height: 24px;
+}
+
+.upper-footer-partner {
+  width: min(100%, 274px);
+  height: auto;
+  margin: 14px auto 0;
+}
+
+.upper-footer-bottom {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-top: 25px;
+  padding-top: 13px;
+  border-top: 1px solid #f5e8d44d;
+  color: #f5e8d4bf;
+  font-size: 14px;
+}
+
+.upper-footer-policies {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0;
+}
+
+.upper-footer-policies > button {
+  cursor: pointer;
+}
+
+.upper-footer-policies > button + button,
+.upper-footer-policies > dialog + button {
+  margin-inline-start: 6px;
+  padding-inline-start: 6px;
+  border-inline-start: 1px solid #f5e8d476;
+}
+
+.upper-footer-credit {
+  margin: 25px 0 0;
+  text-align: center;
+  font-size: 12px;
+}
+
+.upper-footer-policy {
+  width: min(92.7%, 1480px);
+  max-height: 90dvh;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 15px;
+  background: #fffaf3;
+  color: #441a18;
+}
+
+.upper-footer-policy::backdrop {
+  background: #210f0dd9;
+}
+
+.upper-footer-policy-panel {
+  position: relative;
+  padding: 40px 16px 30px;
+}
+
+.upper-footer-policy h2 {
+  margin-bottom: 1em;
+  padding-inline: 10px;
+  font: 400 clamp(24px, 2.6vw, 48px)/1.15 var(--upper-heading, Georgia, serif);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.upper-footer-policy-content {
+  max-height: min(47vh, 500px);
+  padding-inline-end: 16px;
+  overflow: auto;
+  text-align: start;
+  font-size: 15px;
+  line-height: 1.55;
+  scrollbar-color: #a94524 #f5e8d4;
+}
+
+.upper-footer-policy-content > * + * {
+  margin-top: 0.85em;
+}
+
+.upper-footer-policy-content p {
+  white-space: pre-line;
+}
+
+.upper-footer-policy-content ul {
+  padding-inline-start: 1.5em;
+  list-style: disc;
+}
+
+.upper-footer .upper-footer-policy-close {
+  position: absolute;
+  top: 9px;
+  right: 11px;
+  padding: 3px;
+  cursor: pointer;
+}
+
+.upper-footer .upper-footer-policy-close:hover {
+  color: #a94524;
+}
+
+@media (min-width: 650px) {
+  .upper-contact-card {
+    padding: 38px 42px 48px;
+  }
+
+  .upper-contact .upper-contact-card h2,
+  .upper-contact-description {
+    text-align: start;
+  }
+
+  .upper-contact-description {
+    margin-inline: 10px;
+  }
+
+  .upper-contact-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .upper-contact-full {
+    grid-column: 1 / -1;
+  }
+
+  .upper-contact-fields :is(input, select) {
+    min-height: 37px;
+    padding-left: 18px;
+    border-radius: 60px;
+    font-size: 14px;
+  }
+
+  .upper-contact-submit {
+    justify-self: start;
+    min-width: 164px;
+    margin-top: 15px;
+    font-size: 11px;
+  }
+
+  .upper-footer {
+    padding: clamp(46px, 4.635vw, 84px) 4vw 14px;
+  }
+
+  .upper-footer-inner {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: 18px;
+    text-align: start;
+  }
+
+  .upper-footer-logo {
+    width: min(100%, 22.4vw, 420px);
+    margin: 12px auto 0;
+  }
+
+  .upper-footer-info {
+    padding-top: 8px;
+    font-size: clamp(12px, 0.833vw, 16px);
+  }
+
+  .upper-footer-item {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  .upper-footer-links {
+    flex-direction: row;
+    column-gap: clamp(14px, 2.55vw, 46px);
+    margin-top: 8px;
+  }
+
+  .upper-footer-links > .upper-footer-item:not(:last-child) {
+    padding-inline-end: clamp(14px, 2.55vw, 46px);
+    border-inline-end: 1px solid #f5e8d44d;
+  }
+
+  .upper-footer-social a {
+    min-height: 20px;
+    min-width: 14px;
+    font-size: 12px;
+  }
+
+  .upper-footer-social span {
+    font-size: 15px;
+  }
+
+  .upper-footer-social svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .upper-footer-partner {
+    width: clamp(170px, 15.573vw, 295px);
+    margin: 22px 0 0;
+  }
+
+  .upper-footer-bottom {
+    flex-direction: row;
+    font-size: clamp(10px, 0.729vw, 14px);
+  }
+
+  .upper-footer-credit {
+    grid-column: 1 / -1;
+    margin-top: 24px;
+  }
+
+  .upper-footer-policy {
+    border-radius: 40px;
+  }
+
+  .upper-footer-policy-panel {
+    padding: 55px 7vw;
+  }
+
+  .upper-footer .upper-footer-policy-close {
+    top: 22px;
+    right: 24px;
+  }
+}
+
+@media (min-width: 1000px) {
+  .upper-contact {
+    justify-items: end;
+    padding: 40px 7.9vw;
+  }
+
+  .upper-contact-card {
+    width: 48.75%;
+    padding: clamp(38px, 3.75vw, 72px) clamp(34px, 4.5vw, 86px) clamp(46px, 4.5vw, 86px);
+  }
+
+  .upper-contact .upper-contact-card h2 {
+    margin-inline: 10px;
+    font-size: clamp(24px, 2.083vw, 40px);
+    line-height: 1.3;
+  }
+
+  .upper-contact-description {
+    margin-top: 18px;
+    font-size: clamp(13px, 0.9375vw, 18px);
+    line-height: 1.2;
+  }
+
+  .upper-contact-fields {
+    font-size: clamp(13px, 0.9375vw, 18px);
+  }
+}
