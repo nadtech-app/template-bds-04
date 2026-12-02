@@ -50,9 +50,7 @@ export function Location({ title, description, map, mapLogo, mapLines, sidebar, 
                     onClick={() => toggleGroup(index)}
                   >
                     {group.title}
-                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true">
-                      <path d="m4.5 9 7.5 7.5L19.5 9" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
+                    <i className="fa-solid fa-chevron-down" style={{ fontSize: 24 }} aria-hidden="true" />
                   </button>
                   <ul id={listId} hidden={openGroup !== index} className="upper-location-list">
                     {group.items.map(({ id, label }) => (

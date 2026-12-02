@@ -1,3 +1,4 @@
+import { StatCount } from "@/components/stat-count";
 import content from "@/data/upper-east/vi.json";
 import contactDetails from "@/data/upper-east/contact.json";
 import { Contact, Footer } from "./contact";
@@ -68,7 +69,7 @@ export function UpperEastHome() {
                     <div key={label}>
                       <dt>{label}</dt>
                       <dd>
-                        {value}{unit && <small>{unit}</small>}
+                        <StatCount value={value} />{unit && <small>{unit}</small>}
                       </dd>
                     </div>
                   ))}
